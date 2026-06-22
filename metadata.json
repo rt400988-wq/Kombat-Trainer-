@@ -1,0 +1,8 @@
+{
+  "name": "Kombat Trainer V4",
+  "description": "Purely browser-based, gamified neural combat and fitness tracker using MediaPipe Pose tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
